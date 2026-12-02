@@ -1,5 +1,35 @@
 # WebTyper
 
+![WebTyper｜瀏覽器無線文字輸入](.github/media/project-cover.png)
+
+**瀏覽器無線文字輸入**
+
+讓具備 Web Bluetooth 的瀏覽器把文字送到 nRF52840，再由開發板模擬 USB 鍵盤輸出。
+
+[開啟線上展示](https://mixcyanx.github.io/WebTyper/) · [MakerLog 作品集](https://mixcyanx.github.io/makerlog/)
+
+## 專案重點
+
+- 網頁可準備、傳送或停止傳送文字。
+- 電腦端把開發板辨識成 USB 鍵盤。
+- 支援英文、數字與 ASCII 符號。鍵盤配置和輸入法會影響輸出。
+
+## 如何開始
+
+準備相容瀏覽器、nRF52840 開發板和 USB 資料線，依下方原有的韌體與連線文件操作。
+
+## 專案入口
+
+- [`index.html`](index.html)
+- [`firmware/WebTyper/WebTyper.ino`](firmware/WebTyper/WebTyper.ino)
+- [`Images`](Images)
+
+---
+
+## 既有文件
+
+# WebTyper
+
 WebTyper 是一款結合網頁介面與 nRF52840 開發板的無線文字輸入工具。使用者在手機或其他支援 Web Bluetooth 的裝置上準備文字，再由開發板模擬 USB 鍵盤，輸入到電腦目前游標所在的位置。目標電腦不需要執行專用接收程式。
 
 **網頁介面 → BLE → nRF52840 → USB HID 鍵盤 → 電腦**
